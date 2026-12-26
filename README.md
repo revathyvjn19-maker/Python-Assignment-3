@@ -9,12 +9,25 @@ Problem Statement: Create a Python program that implements a simple number
 guessing game using a while loop. The program should make use of control 
 statements such as else, break, and continue. 
 
+1. Set Up the Game: 
+★ Generate a random number between 1 and 10 that the user has to guess. 
+Import random and use randint function.
+
 **import random
-secret_number = random.randint(1, 10)
-attempts = 3
-while attempts > 0:
-    guess = int(input("Guess the number (between 1 and 10): "))
-    if guess < 1 or guess > 10:
+secret_number = random.randint(1, 10)**
+
+2. Prompt the User: 
+
+**attempts = 3**
+
+3. Implement the Guessing Logic:
+   
+**while attempts > 0:
+    guess = int(input("Guess the number (between 1 and 10): "))**
+
+4. Control Statements:
+       
+    **if guess < 1 or guess > 10:
         print("Your guess is out of range. Please guess a number between 1 and 10.")
         continue
     attempts -= 1
@@ -24,7 +37,7 @@ while attempts > 0:
         print("Too low. Try again.")
     else:
         print("Congratulations! You guessed the correct number.")
-        break
+        break        
 else:
     print("Better luck next time!")**
 
