@@ -37,10 +37,18 @@ Problem Statement: Create a Python program that generates and prints a
 multiplication table (from 1 to 10) for a given number using a for loop and the range 
 function.
 
-**number = int(input("Enter the number for which you want the multiplication table: "))
-for i in range(1, 11):
-    result = number * i
-    print(f"{number} x {i} = {result}")**
+1. Prompt user for Input.
+   
+**number = int(input("Enter the number for which you want the multiplication table: "))**
+
+2. Generate the Multiplication Table:
+   
+**for i in range(1, 11):
+    result = number * i**
+
+ 3. Display the Multiplication Table:
+    
+    **print(f"{number} x {i} = {result}")**
 
 # Function: 
 
@@ -50,11 +58,19 @@ Problem Statement: Create a Python program that calculates the Body Mass Index
 (BMI). 
 Hint: BMI = weight (kg) / [height (m)]²  
 
+1. Define a function calculate_bmi(weight, height) that returns the BMI.
+   
 **def calculate_bmi(weight, height):
     bmi = weight / (height ** 2)
-    return bmi
-weight = float(input("Enter your weight in kg: "))
-height = float(input("Enter your height in meters: "))
-result = calculate_bmi(weight, height)
+    return bmi**
+
+2. Prompt the user for their weight (in kg) and height (in meters).
+    
+**weight = float(input("Enter your weight in kg: "))
+height = float(input("Enter your height in meters: "))**
+
+3. Use the function to calculate and display the BMI
+   
+**result = calculate_bmi(weight, height)
 print("Your BMI is:", round(result, 2))**
 
